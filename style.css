@@ -1,0 +1,590 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #000;
+}
+
+.main {
+    background-image: url("assets/images/bg.jpg");
+    /* is se background mai color ki jagah image add karte hai */
+    background-position: center center;
+    /* is se image upar niche, left right dono side se centers ho jayega */
+    background-repeat: no-repeat;
+    /* is se image repeat nahi hoga jitna orignal image hai utna hi hoga bus */
+    background-size: max(1200px, 100vw);
+    /* is se mobile aur desktop pai dono mai apne app resize ho jayega */
+    height: 644px;
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.main .box {
+    /* is se image ke upar ak black box aa jata hai aur use kam karne liye opacity use karte hai */
+    position: absolute;
+    top: 0;
+    height: 644px;
+    width: 100%;
+    opacity: 0.70;
+    /* this is opacity ise black color kam ya jada dark aur halka kar sakte hai */
+    background-color: black;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 75vw;
+    height: 100px;
+    margin: auto;
+}
+
+nav img {
+    width: 148px;
+    position: relative;
+    /* color aur dark karne ke liye use hota hai */
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100% - 100px);
+    flex-direction: column;
+    color: white;
+    position: relative;
+    /* is se box mai background black hai vo uske andar nahi bhar aaye uske liye ye use hua hai */
+    padding: 0 30px;
+    overflow: hidden;
+    z-index: 5;
+    gap: 10px;
+}
+
+
+.hero> :nth-child(1) {
+    /* isme > iska matlab ye hai iske niche koi aur bhi div ya sections add kiya to vo dusro pai changes nahi hoga */
+    font-size: 48px;
+    font-weight: bolder;
+    text-align: center;
+    max-width: 600px;
+}
+
+.hero> :nth-child(2) {
+    font-size: 25px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 20px;
+    font-weight: 550;
+    text-align: center;
+}
+
+.hero> :nth-child(4) {
+    font-size: 16px;
+    font-weight: 450;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.gradient-line {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right,
+            rgba(229, 9, 20, 0) 0%,
+            rgba(229, 9, 20, 1)50%,
+            rgba(229, 9, 20, 0) 100%);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 7;
+    border-radius: 50% 50% 0 0;
+}
+
+.btn {
+    font-weight: 400;
+    padding: 8px 10px;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.btn-language {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 6px 14px;
+}
+
+.btn-language img {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 8px 55px;
+    font-size: 20px;
+    border-radius: 5px;
+    font-weight: 400;
+}
+
+.hero-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.main input {
+    padding: 14px;
+    width: 350px;
+    max-width: 90%;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+
+.first img {
+    height: 50%;
+}
+
+
+.first ul li {
+    list-style: none;
+}
+
+.first {
+    padding: 40px;
+    scroll-behavior: smooth;
+    max-width: 1400px;
+    margin: auto;
+    padding-top: 40px;
+}
+
+.section-title {
+    font-family: 'Martel Sans', sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+}
+
+.slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 30px;
+    margin-bottom: 10px;
+
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.movie-card {
+    position: relative;
+    min-width: 180px;
+    transition: 0.3s;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+.movie-card img {
+    border-radius: 10px;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.movie-card:hover {
+    transform: scale(1.08);
+}
+
+.Img-num {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    font-size: 90px;
+    position: absolute;
+    left: -10px;
+    bottom: 8px;
+}
+
+
+
+.second {
+    flex-wrap: wrap;
+    color: white;
+    margin: auto;
+    max-width: 1400px;
+    padding-top: -40px;
+}
+
+.tittle {
+    font-family: 'Martel Sans', sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+}
+
+.head-card {
+    display: flex;
+    gap: 20px;
+    padding: 10px 30px;
+    margin-bottom: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 10px auto;
+    background: rgba(95, 3, 200, 0.721);
+    width: 300px;
+    height: 250px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    padding: 10px;
+    margin: 3px 3px;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    margin-top: 65px;
+}
+
+.faq h2 {
+    font-family: 'Martel Sans', sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+    padding-left: 85px;
+}
+
+.faqbox {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Martel Sans', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    background-color: rgba(139, 138, 138, 0.329);
+    color: white;
+    padding: 25px;
+    max-width: 84vw;
+    margin: 10px auto;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox:hover {
+    background-color: rgba(124, 123, 123, 0.523);
+}
+
+.acc-create {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    margin: 50px auto;
+}
+
+.acc-create h3 {
+    font-family: 'Martel Sans', sans-serif;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.acc-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.btn-acc {
+    background-color: red;
+    color: white;
+    padding: 7px 60px;
+    font-size: 25px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+footer {
+    color: white;
+    max-width: 85vw;
+    margin: auto;
+    padding: 15px;
+}
+
+.question {
+    padding: 34px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+
+.footer a {
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+}
+
+.footer-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-btn{
+    margin-top: 55px;
+}
+
+.footer-text{
+    margin-top: 50px;
+}
+
+.footer-text h4{
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.footer-text p{
+    font-size: 14px;
+    margin-bottom: 50px;
+   padding-bottom: 20px;
+}
+
+
+@media (max-width: 600px) {
+    nav {
+        max-width: 95vw;
+    }
+
+    .lang-btn {
+        display: none;
+    }
+
+    .down-icon {
+        display: none;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero-btn {
+        flex-direction: column;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .main input {
+        width: 100%;
+    }
+
+    .btn-red {
+        width: 100%;
+    }
+
+    .second{
+        max-width: 700px; 
+    }
+
+    .tittle{
+        font-size: 18px;
+    }
+
+    .head-card{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card{
+        display: flex;
+        flex-direction: column;
+        width: 350px;
+        height: 200px;
+    }
+
+    .faq h2{
+        font-size: 20px;
+        padding-left: 15px;
+    }
+
+    .faqbox{
+        font-size: 22px;
+        font-weight: 350;
+        max-width: 80vw;
+    }
+
+    .acc-btn{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+}
+
+
+@media (max-width: 900px) {
+    .default-ltr-iqcdef-cache-17qmyjp {
+        font-family: unset;
+        font-size: 2.5rem;
+        font-weight: 700;
+    }
+     nav {
+        max-width: 95vw;
+    }
+
+    .lang-btn {
+        display: none;
+    }
+
+    .down-icon {
+        display: none;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero-btn {
+        flex-direction: column;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .main input {
+        width: 100%;
+    }
+
+    .btn-red {
+        width: 100%;
+    }
+
+    .second{
+        max-width: 700px; 
+    }
+
+    .tittle{
+        font-size: 18px;
+    }
+
+    .head-card{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card{
+        display: flex;
+        flex-direction: column;
+        width: 350px;
+        height: 200px;
+    }
+
+    .faq h2{
+        font-size: 20px;
+        padding-left: 15px;
+    }
+
+    .faqbox{
+        font-size: 22px;
+        font-weight: 350;
+        max-width: 80vw;
+    }
+
+    .acc-btn{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+}
